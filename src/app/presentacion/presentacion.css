@@ -1,0 +1,21 @@
+.contenedor {
+  text-align: center;
+  margin-top: 50px;
+}
+
+h1 {
+  color: #1976d2;
+  font-family: Arial, sans-serif;
+  font-size: 2rem;
+}
+
+p {
+  color: #444;
+  font-size: 1.1rem;
+}
+
+img {
+  width: 200px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
